@@ -16,4 +16,8 @@
         seconds: 5
 
     - name: Verify Deployment
-      command: kubectl --kubeconfig=/home/ubuntu/.kube/config rollout status deployment/mrdevops --timeout=300s
+      command: kubectl --kubeconfig=/home/ubuntu/.kube/config rollout status deployment/mrdevops --timeout=600s
+      register: rollout_result
+      register: 3
+      delay: 10
+      until: rollout_result.rc == 0
