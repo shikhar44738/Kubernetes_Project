@@ -9,7 +9,7 @@ spec:
   ports:
     - port: 8080                # Container Port Exposed
       targetPort: 80            # Pods Port
-      nodePort: 312000
+      nodePort: 31200
     
   selector:
       app: mrdevops               # Apply all service to any pods which has the specific label
